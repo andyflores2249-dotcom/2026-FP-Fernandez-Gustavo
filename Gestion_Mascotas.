@@ -1,55 +1,65 @@
-# Sistema de gestión de mascotas
+# SISTEMA DE GESTIÓN DE MASCOTAS
+# Programación tradicional y orientada a objetos
 
-## Nombre del estudiante
-Andy Joel Villalta Flores
+# -------- PROGRAMA TRADICIONAL --------
 
-## Descripción del proyecto
+def registrar_mascota():
+    nombre = input("Ingrese el nombre: ")
+    especie = input("Ingrese la especie: ")
+    edad = int(input("Ingrese la edad: "))
+    return nombre, especie, edad
 
-Este proyecto consiste en desarrollar dos programas en Python
-para registrar y mostrar la información básica de las mascotas,
-utilizando la programación tradicional y la programación
-orientada a objetos.
 
-## Programa tradicional
+def mostrar_mascota(nombre, especie, edad):
+    print("\n--- MASCOTA REGISTRADA ---")
+    print("Nombre:", nombre)
+    print("Especie:", especie)
+    print("Edad:", edad, "años")
 
-Utiliza funciones y variables para solicitar el nombre,
-la especie y la edad de una mascota mediante el teclado.
-Posteriormente, muestra los datos de forma organizada.
 
-## Programa orientado a objetos
+# Ejecutar programa tradicional
+print("PROGRAMACIÓN TRADICIONAL")
+nombre, especie, edad = registrar_mascota()
+mostrar_mascota(nombre, especie, edad)
 
-Utiliza una clase llamada Mascota, que contiene los atributos
-nombre, especie y edad.
 
-También implementa los métodos mostrar_informacion()
-y hacer_sonido(), creando dos objetos para demostrar
-el funcionamiento del programa.
+# -------- PROGRAMACIÓN ORIENTADA A OBJETOS --------
 
-## Estructura del proyecto
+# Clase Mascota
+class Mascota:
 
-- programacion_tradicional/
-  - tradicional.py
-- programacion_poo/
-  - main.py
-  - mascota.py
-- README.md
+    # Constructor y atributos
+    def __init__(self, nombre, especie, edad):
+        self.nombre = nombre
+        self.especie = especie
+        self.edad = edad
 
-## Reflexión
+    # Método para mostrar información
+    def mostrar_informacion(self):
+        print("\n--- INFORMACIÓN DE LA MASCOTA ---")
+        print("Nombre:", self.nombre)
+        print("Especie:", self.especie)
+        print("Edad:", self.edad, "años")
 
-Durante esta actividad aprendí a diferenciar la programación
-tradicional de la programación orientada a objetos.
+    # Método para realizar sonidos
+    def hacer_sonido(self):
+        if self.especie.lower() == "perro":
+            print("¡Guau, guau!")
+        elif self.especie.lower() == "gato":
+            print("¡Miau, miau!")
+        else:
+            print("Sonido de mascota")
 
-La programación tradicional utiliza funciones y variables
-para resolver un problema, mientras que la programación
-orientada a objetos permite organizar la información
-mediante clases, atributos y métodos.
 
-Considero que ambos enfoques son útiles, pero la programación
-orientada a objetos facilita la organización y reutilización
-del código en proyectos más grandes.
+# Creación de objetos
+mascota1 = Mascota("Max", "Perro", 3)
+mascota2 = Mascota("Luna", "Gato", 2)
 
-## Herramientas utilizadas
+# Ejecutar programa POO
+print("\nPROGRAMACIÓN ORIENTADA A OBJETOS")
 
-- Python
-- PyCharm
-- GitHub
+mascota1.mostrar_informacion()
+mascota1.hacer_sonido()
+
+mascota2.mostrar_informacion()
+mascota2.hacer_sonido()
