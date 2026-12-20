@@ -1,0 +1,55 @@
+# Sistema de gestión de mascotas
+
+## Nombre del estudiante
+Andy Joel Villalta Flores
+
+## Descripción del proyecto
+
+Este proyecto consiste en desarrollar dos programas en Python
+para registrar y mostrar la información básica de las mascotas,
+utilizando la programación tradicional y la programación
+orientada a objetos.
+
+## Programa tradicional
+
+Utiliza funciones y variables para solicitar el nombre,
+la especie y la edad de una mascota mediante el teclado.
+Posteriormente, muestra los datos de forma organizada.
+
+## Programa orientado a objetos
+
+Utiliza una clase llamada Mascota, que contiene los atributos
+nombre, especie y edad.
+
+También implementa los métodos mostrar_informacion()
+y hacer_sonido(), creando dos objetos para demostrar
+el funcionamiento del programa.
+
+## Estructura del proyecto
+
+- programacion_tradicional/
+  - tradicional.py
+- programacion_poo/
+  - main.py
+  - mascota.py
+- README.md
+
+## Reflexión
+
+Durante esta actividad aprendí a diferenciar la programación
+tradicional de la programación orientada a objetos.
+
+La programación tradicional utiliza funciones y variables
+para resolver un problema, mientras que la programación
+orientada a objetos permite organizar la información
+mediante clases, atributos y métodos.
+
+Considero que ambos enfoques son útiles, pero la programación
+orientada a objetos facilita la organización y reutilización
+del código en proyectos más grandes.
+
+## Herramientas utilizadas
+
+- Python
+- PyCharm
+- GitHub
